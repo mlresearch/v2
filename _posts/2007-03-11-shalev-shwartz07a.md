@@ -27,6 +27,7 @@ lastpage: 459
 page: 452-459
 order: 452
 cycles: false
+bibtex_author: Shalev-Shwartz, Shai and Singer, Yoram
 author:
 - given: Shai
   family: Shalev-Shwartz

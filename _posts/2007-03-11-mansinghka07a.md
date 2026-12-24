@@ -20,6 +20,7 @@ lastpage: 322
 page: 315-322
 order: 315
 cycles: false
+bibtex_author: Mansinghka, Vikash K. and Roy, Daniel M. and Rifkin, Ryan and Tenenbaum, Josh
 author:
 - given: Vikash K.
   family: Mansinghka

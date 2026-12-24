@@ -21,6 +21,7 @@ lastpage: 419
 page: 412-419
 order: 412
 cycles: false
+bibtex_author: Salakhutdinov, Ruslan and Hinton, Geoff
 author:
 - given: Ruslan
   family: Salakhutdinov

@@ -20,6 +20,7 @@ lastpage: 443
 page: 436-443
 order: 436
 cycles: false
+bibtex_author: Schraudolph, Nicol N. and Yu, Jin and G{\"{u}}nter, Simon
 author:
 - given: Nicol N.
   family: Schraudolph

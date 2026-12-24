@@ -23,6 +23,7 @@ lastpage: 435
 page: 428-435
 order: 428
 cycles: false
+bibtex_author: Schaffoner, Martin and Andelic, Edin and Katz, Marcel and Kr{\"{u}}ger, Sven E. and Wendemuth, Andreas
 author:
 - given: Martin
   family: Schaffoner

@@ -22,6 +22,7 @@ lastpage: 523
 page: 516-523
 order: 516
 cycles: false
+bibtex_author: Sminchisescu, Cristian and Welling, Max
 author:
 - given: Cristian
   family: Sminchisescu

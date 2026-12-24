@@ -25,6 +25,7 @@ lastpage: 491
 page: 484-491
 order: 484
 cycles: false
+bibtex_author: Shivaswamy, Pannagadatta K. and Jebara, Tony
 author:
 - given: Pannagadatta K.
   family: Shivaswamy

@@ -23,6 +23,7 @@ lastpage: 619
 page: 612-619
 order: 612
 cycles: false
+bibtex_author: Weinberger, Kilian Q. and Tesauro, Gerald
 author:
 - given: Kilian Q.
   family: Weinberger

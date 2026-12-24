@@ -16,6 +16,7 @@ lastpage: 475
 page: 468-475
 order: 468
 cycles: false
+bibtex_author: Shawe-Taylor, John and Dolia, Alex
 author:
 - given: John
   family: Shawe-Taylor

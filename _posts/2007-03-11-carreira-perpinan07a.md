@@ -20,6 +20,7 @@ lastpage: 66
 page: 59-66
 order: 59
 cycles: false
+bibtex_author: Carreira-Perpi{\~{n}}{\'{a}}n, Miguel A. and Lu, Zhengdong
 author:
 - given: Miguel A.
   family: Carreira-Perpiñán

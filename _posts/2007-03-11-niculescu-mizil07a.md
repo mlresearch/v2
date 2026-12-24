@@ -20,6 +20,7 @@ lastpage: 346
 page: 339-346
 order: 339
 cycles: false
+bibtex_author: Niculescu-Mizil, Alexandru and Caruana, Rich
 author:
 - given: Alexandru
   family: Niculescu-Mizil
