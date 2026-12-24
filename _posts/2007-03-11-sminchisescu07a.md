@@ -11,6 +11,7 @@ abstract: One of the main shortcomings of Markov chain Monte Carlo samplers is t
   the method on a ‘real world’ vision application of inferring 3-D human body pose
   from single 2-D images.
 pdf: http://proceedings.mlr.press/v2/sminchisescu07a/sminchisescu07a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: sminchisescu07a

@@ -9,6 +9,7 @@ abstract: We introduce the Laplacian Eigenmaps Latent Variable Model (LELVM), a 
   LELVM is simple, nonparametric and computationally not very costly, and is shown
   to perform well with motion-capture data.
 pdf: http://proceedings.mlr.press/v2/carreira-perpinan07a/carreira-perpinan07a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: carreira-perpinan07a

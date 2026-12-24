@@ -9,6 +9,7 @@ abstract: We develop stochastic variants of the well-known BFGS quasi-Newton opt
   We are working on analyzing the convergence of online (L)BFGS, and extending it
   to nonconvex optimization problems.
 pdf: http://proceedings.mlr.press/v2/schraudolph07a/schraudolph07a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: schraudolph07a

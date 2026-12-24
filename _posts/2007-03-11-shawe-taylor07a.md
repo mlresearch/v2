@@ -5,6 +5,7 @@ abstract: The paper introduces a new framework for learning probability density 
   tasks by training it to fit a small subsample. Experimental evidence is given to
   support the theoretical analysis.
 pdf: http://proceedings.mlr.press/v2/shawe-taylor07a/shawe-taylor07a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: shawe-taylor07a

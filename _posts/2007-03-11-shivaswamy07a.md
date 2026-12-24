@@ -14,6 +14,7 @@ abstract: A novel technique is proposed for improving the standard Vapnik-Chervo
   can be kernelized via extensions to Hilbert spaces. Promising experimental results
   are shown on several standardized datasets.
 pdf: http://proceedings.mlr.press/v2/shivaswamy07a/shivaswamy07a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: shivaswamy07a

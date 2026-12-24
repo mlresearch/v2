@@ -9,6 +9,7 @@ abstract: We present AClass, a simple, online, parallelizable algorithm for supe
   while remaining computationally efficient. We compare AClass to several standard
   classification algorithms and show competitive performance.
 pdf: http://proceedings.mlr.press/v2/mansinghka07a/mansinghka07a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: mansinghka07a

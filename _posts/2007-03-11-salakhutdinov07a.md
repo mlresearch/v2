@@ -10,6 +10,7 @@ abstract: We show how to pretrain and fine-tune a multilayer neural network to l
   neighbor classification, our method uses these dimensions to explicitly represent
   transformations of the digits that do not affect their identity.
 pdf: http://proceedings.mlr.press/v2/salakhutdinov07a/salakhutdinov07a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: salakhutdinov07a

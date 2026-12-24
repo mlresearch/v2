@@ -16,6 +16,7 @@ abstract: 'Label ranking is the task of ordering labels with respect to their re
   an interior point procedure to the label ranking task. We demonstrate the potential
   of our approach in a few experiments with email categorization tasks.'
 pdf: http://proceedings.mlr.press/v2/shalev-shwartz07a/shalev-shwartz07a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: shalev-shwartz07a

@@ -12,6 +12,7 @@ abstract: Kernel regression is a well-established method for nonlinear regressio
   Further, we show that our algorithm can be viewed as a supervised variation of PCA
   and can be used for dimensionality reduction and high dimensional data visualization.
 pdf: http://proceedings.mlr.press/v2/weinberger07a/weinberger07a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: weinberger07a

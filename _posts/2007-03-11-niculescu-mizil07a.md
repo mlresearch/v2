@@ -9,6 +9,7 @@ abstract: We consider the problem of learning Bayes Net structures for related t
   that learning the structures for related tasks using the proposed method yields
   better results than learning the structures independently.
 pdf: http://proceedings.mlr.press/v2/niculescu-mizil07a/niculescu-mizil07a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: niculescu-mizil07a

@@ -11,6 +11,7 @@ abstract: A novel training algorithm for sparse kernel density estimates by regr
   methods such as Parzen windows, Gaussian Mixture Models, and ε-Support Vector Density
   models [1].
 pdf: http://proceedings.mlr.press/v2/schaffoner07a/schaffoner07a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: schaffoner07a
